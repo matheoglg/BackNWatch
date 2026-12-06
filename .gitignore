@@ -1,0 +1,11 @@
+# entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# videos del equipo privados
+*.mp4
+*.mov
+*.avi
+# el modelo de postura se regenera en cada computadora
+modelos/modelo_postura.pkl
